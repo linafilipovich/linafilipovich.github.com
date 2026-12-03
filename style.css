@@ -1,327 +1,100 @@
 
-@font-face {
-    font-family: 'Bitcount Grid Double';
-    src: url('fonts/BitcountGridDouble-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
+/* FULLSCREEN HOME */
+
+body.fullscreen-home {
+    padding: 40px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow: hidden;
+    background: #000;
 }
 
-:root {
-    --background: #000;
-    --foreground: #fff;
-    --accent: #ff0000;
-    --margin: 40px;
-}
-
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    padding: var(--margin);
-    background: var(--background);
-    color: var(--foreground);
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px;
-    line-height: 1.4;
-    overflow-x: hidden;
-    isolation: isolate;
-}
-
-/* LINKS */
-
-a {
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
-
-a:hover {
-    color: var(--accent);
-}
-
-a:active {
-    color: var(--accent);
-}
-
-::selection {
-    background: red;
-    color: white;
-}
-
-/* HEADER */
-
-header h1 {
-    font-family: 'Bitcount Grid Double', monospace;
-    font-size: clamp(32px, 7vw, 86px);
-    font-weight: normal;
-    line-height: 1.1;
-    margin: 0 0 25px;
-    cursor: default;
-    background-color: transparent;
-}
-
-body.invert-colors header h1 {
-    color: #fff;
-    text-shadow:
-        0 0 10px #fff,
-        0 0 20px #fff,
-        0 0 30px #fff,
-        0 0 40px #fff;
-}
-
-/* NAVIGATION */
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px 25px;
-    list-style: none;
-    padding: 0;
-    margin: 0 0 55px;
-}
-
-nav a {
-    font-size: 14px;
-}
-
-/* SECTIONS */
-
-section {
-    scroll-margin-top: 30px;
-}
-
-.section-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 15px;
-    padding: 12px 0;
-    margin-bottom: 20px;
-    border-top: 1px solid #666;
-    font-size: 12px;
-}
-
-/* SELECTED WORKS */
-
-.works-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: 24px;
-    row-gap: 45px;
-    align-items: start;
-}
-
-.work {
-    min-width: 0;
-}
-
-.work.featured {
-    grid-column: 1 / -1;
-}
-
-.work img {
-    display: block;
-    width: 100%;
-    height: auto;
-    background: #111;
-}
-
-.work-caption {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 15px;
-    padding-top: 10px;
-    font-size: 11px;
-    line-height: 1.4;
-}
-
-.work-caption span:last-child {
-    flex-shrink: 0;
-}
-
-/* INFORMATION */
-
-#info {
-    margin-top: 100px;
-}
-
-.bio {
-    max-width: 700px;
-}
-
-main p {
-    font-size: 13px;
-    line-height: 1.5;
-    margin: 0 0 15px;
-}
-
-.info-links {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    margin-top: 35px;
-}
-
-/* FOOTER */
-
-footer {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    border-top: 1px solid #666;
-    margin-top: 80px;
-    padding: 15px 0 70px;
-    font-size: 11px;
-}
-
-/* ORTHODOX CROSS */
-
-.corner-cross {
+.fullscreen-home .home-background {
     position: fixed;
-    bottom: 25px;
-    right: 40px;
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 65px;
-    line-height: 1;
+    inset: 0;
+    background-image:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.45),
+            transparent 35%,
+            transparent 75%,
+            rgba(0, 0, 0, 0.25)
+        ),
+        url('images/iconostasis.jpg');
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    z-index: -2;
+}
+
+.fullscreen-home header {
+    position: relative;
+    z-index: 2;
+}
+
+.fullscreen-home header h1 {
+    font-size: clamp(32px, 7vw, 86px);
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.fullscreen-home nav ul {
+    margin-bottom: 0;
+}
+
+.fullscreen-home nav a {
+    font-size: 14px;
+    color: #fff;
+}
+
+.fullscreen-home nav a:hover {
+    color: red;
+}
+
+.fullscreen-home .home-caption {
+    position: fixed;
+    bottom: 40px;
+    left: 40px;
+    font-size: 11px;
     color: #fff;
     text-decoration: none;
-    background-color: transparent;
-    mix-blend-mode: difference;
-    z-index: 10;
+    z-index: 2;
 }
 
-.corner-cross:hover {
-    color: red;
+.fullscreen-home .home-caption:hover {
+    text-decoration: underline;
+}
+
+.fullscreen-home .corner-cross {
     mix-blend-mode: normal;
+    color: #fff;
+    bottom: 30px;
 }
-
-/* RED BACKGROUND IMAGE */
-
-#red-bg-photo {
-    position: fixed;
-    inset: 0;
-    background:
-        linear-gradient(
-            rgba(255, 0, 0, 0.75),
-            rgba(255, 0, 0, 0.75)
-        ),
-        url('image2.jpg') center center / cover no-repeat;
-    opacity: 0;
-    pointer-events: none;
-    transition: opacity 0.5s ease;
-    z-index: -1;
-}
-
-/* NOISE EFFECT */
-
-#red-bg-photo::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: repeating-linear-gradient(
-        0deg,
-        rgba(255, 255, 255, 0.02) 0px,
-        rgba(255, 255, 255, 0.02) 1px,
-        transparent 1px,
-        transparent 2px
-    ),
-    repeating-linear-gradient(
-        90deg,
-        rgba(255, 255, 255, 0.02) 0px,
-        rgba(255, 255, 255, 0.02) 1px,
-        transparent 1px,
-        transparent 2px
-    );
-    mix-blend-mode: overlay;
-    opacity: 0.15;
-    pointer-events: none;
-}
-
-/* CURSOR GLOW */
-
-#glow-dot {
-    position: fixed;
-    pointer-events: none;
-    width: 0;
-    height: 0;
-    border-radius: 25%;
-    background: transparent;
-    box-shadow:
-        0 0 10px 10px rgba(255, 255, 255, 0.7),
-        0 0 25px 20px rgba(255, 255, 255, 0.5),
-        0 0 40px 35px rgba(255, 255, 255, 0.3),
-        0 0 60px 55px rgba(255, 255, 255, 0.15),
-        0 0 80px 75px rgba(255, 255, 255, 0.07);
-    opacity: 0;
-    transition: opacity 0.3s ease;
-    transform: translate(-50%, -50%);
-    z-index: 9999;
-}
-
-/* MOBILE */
 
 @media (max-width: 700px) {
 
-    :root {
-        --margin: 18px;
+    body.fullscreen-home {
+        padding: 18px;
     }
 
-    header h1 {
+    .fullscreen-home header h1 {
         font-size: clamp(28px, 7.5vw, 52px);
-        margin-bottom: 22px;
     }
 
-    nav ul {
-        gap: 12px 18px;
-        margin-bottom: 35px;
+    .fullscreen-home .home-background {
+        background-position: center center;
     }
 
-    nav a {
+    .fullscreen-home .home-caption {
+        bottom: 25px;
+        left: 18px;
+        font-size: 10px;
+    }
+
+    .fullscreen-home nav a {
         font-size: 12px;
     }
-
-    .works-grid {
-        grid-template-columns: 1fr;
-        row-gap: 30px;
-    }
-
-    #info {
-        margin-top: 60px;
-    }
-
-    .corner-cross {
-        right: 18px;
-        bottom: 18px;
-        font-size: 45px;
-    }
-
-    #glow-dot {
-        display: none;
-    }
 }
 
-@media (hover: none), (pointer: coarse) {
-    #glow-dot {
-        display: none;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    #glow-dot,
-    #red-bg-photo {
-        display: none;
-    }
-}
+  
