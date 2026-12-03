@@ -80,7 +80,9 @@ header h1 {
     margin: 0 0 25px;
     color: white;
     background: transparent;
-    transition: text-shadow 0.8s ease;
+    transition:
+        color 0.8s ease,
+        text-shadow 0.8s ease;
 }
 
 header h1 a {
@@ -106,6 +108,9 @@ nav a {
     color: white;
     text-decoration: none;
     white-space: nowrap;
+    transition:
+        color 0.8s ease,
+        text-shadow 0.8s ease;
 }
 
 nav a:hover {
@@ -157,7 +162,7 @@ body.fullscreen-home {
 
 /* ========================================
    SECONDARY IMAGE — PARADISE
-   DARK / SILVER BLUE MODE
+   BLEACHED / GHOST MODE
 ======================================== */
 
 #red-bg-photo {
@@ -166,19 +171,16 @@ body.fullscreen-home {
 
     background:
         linear-gradient(
-            to bottom,
-            rgba(0, 0, 0, 0.40),
-            transparent 30%,
-            transparent 65%,
-            rgba(0, 0, 0, 0.45)
-        ),
-        linear-gradient(
-            rgba(35, 45, 110, 0.20),
-            rgba(35, 45, 110, 0.20)
+            rgba(235, 238, 245, 0.45),
+            rgba(235, 238, 245, 0.45)
         ),
         url('image3.jpg') center center / cover no-repeat;
 
-    filter: grayscale(65%) saturate(80%) brightness(0.75) contrast(1.15);
+    filter:
+        grayscale(60%)
+        saturate(70%)
+        brightness(1.20)
+        contrast(0.80);
 
     opacity: 0;
     pointer-events: none;
@@ -231,19 +233,6 @@ body.invert-colors #red-bg-photo {
 }
 
 /* ========================================
-   TITLE GLOW
-======================================== */
-
-body.invert-colors header h1,
-body.fullscreen-home.invert-colors header h1 {
-    color: white;
-
-    text-shadow:
-        0 0 5px rgba(255, 255, 255, 0.7),
-        0 0 12px rgba(255, 255, 255, 0.4);
-}
-
-/* ========================================
    IMAGE CAPTIONS
 ======================================== */
 
@@ -265,7 +254,10 @@ body.fullscreen-home.invert-colors header h1 {
     z-index: 5;
     pointer-events: none;
 
-    transition: opacity 0.8s ease;
+    transition:
+        opacity 0.8s ease,
+        color 0.8s ease,
+        text-shadow 0.8s ease;
 }
 
 .caption-title {
@@ -324,6 +316,10 @@ body.invert-colors .caption-secondary {
 
     z-index: 10;
     mix-blend-mode: difference;
+
+    transition:
+        color 0.8s ease,
+        text-shadow 0.8s ease;
 }
 
 .corner-cross:hover {
@@ -334,6 +330,32 @@ body.invert-colors .caption-secondary {
 .fullscreen-home .corner-cross {
     mix-blend-mode: normal;
     text-shadow: 0 1px 5px #000;
+}
+
+/* ========================================
+   INVERTED INTERFACE
+   BLACK TYPOGRAPHY
+======================================== */
+
+body.fullscreen-home.invert-colors header h1,
+body.fullscreen-home.invert-colors nav a,
+body.fullscreen-home.invert-colors .corner-cross {
+    color: #111;
+    text-shadow: none;
+}
+
+body.fullscreen-home.invert-colors .caption-secondary {
+    color: #111;
+    text-shadow: none;
+}
+
+body.fullscreen-home.invert-colors nav a:hover {
+    color: #111;
+    text-decoration: underline;
+}
+
+body.fullscreen-home.invert-colors .corner-cross:hover {
+    color: #555;
 }
 
 /* ========================================
@@ -547,7 +569,9 @@ footer {
 
     #red-bg-photo,
     header h1,
-    .home-caption {
+    nav a,
+    .home-caption,
+    .corner-cross {
         transition: none;
     }
 }
