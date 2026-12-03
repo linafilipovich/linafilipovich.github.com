@@ -175,8 +175,8 @@ body.fullscreen-home {
             rgba(25, 45, 128, 0.08),
             rgba(25, 45, 128, 0.08)
         ),
-        url('image2.jpg') center center / cover no-repeat;
-
+        url('image3.jpg') center center / cover no-repeat;
+   
     filter: grayscale(35%) brightness(0.85);
 
     opacity: 0;
