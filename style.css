@@ -157,6 +157,7 @@ body.fullscreen-home {
 
 /* ========================================
    SECONDARY IMAGE — PARADISE
+   DARK / SILVER BLUE MODE
 ======================================== */
 
 #red-bg-photo {
@@ -172,12 +173,12 @@ body.fullscreen-home {
             rgba(0, 0, 0, 0.45)
         ),
         linear-gradient(
-            rgba(25, 45, 128, 0.08),
-            rgba(25, 45, 128, 0.08)
+            rgba(35, 45, 110, 0.20),
+            rgba(35, 45, 110, 0.20)
         ),
         url('image3.jpg') center center / cover no-repeat;
-   
-    filter: grayscale(45%) saturate(85%) brightness(0.90);
+
+    filter: grayscale(65%) saturate(80%) brightness(0.75) contrast(1.15);
 
     opacity: 0;
     pointer-events: none;
@@ -230,7 +231,7 @@ body.invert-colors #red-bg-photo {
 }
 
 /* ========================================
-   SUBTLE TITLE GLOW
+   TITLE GLOW
 ======================================== */
 
 body.invert-colors header h1,
