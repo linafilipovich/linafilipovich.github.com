@@ -162,9 +162,8 @@ body.fullscreen-home {
 
 /* ========================================
    SECONDARY IMAGE — PARADISE
-   BLEACHED / GHOST MODE
+   ICE WHITE / GHOST MODE
 ======================================== */
-
 
 #red-bg-photo {
     position: fixed;
@@ -187,6 +186,10 @@ body.fullscreen-home {
     pointer-events: none;
     transition: opacity 0.8s ease;
     z-index: -1;
+}
+
+body.invert-colors #red-bg-photo {
+    opacity: 1;
 }
 
 /* ========================================
@@ -572,4 +575,3 @@ footer {
         transition: none;
     }
 }
-
