@@ -2,16 +2,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Lina Filipovich — artist and musician based in Paris." />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Lina Filipovich</title>
-    <link rel="stylesheet" href="style.css" />
+
+    <meta name="description" content="Lina Filipovich — multidisciplinary artist and musician based in Paris.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body class="fullscreen-home">
 
+    <!-- BACKGROUND IMAGES -->
+
     <div class="home-background"></div>
+    <div id="red-bg-photo"></div>
+
+    <!-- HEADER -->
 
     <header>
         <h1>Lina Filipovich</h1>
@@ -20,43 +28,81 @@
             <ul>
                 <li><a href="works.html">𖤐 Works</a></li>
                 <li><a href="https://linafilipovich.bandcamp.com/music">★ Sound</a></li>
-                <li><a href="works.html#info">☾ Info</a></li>
+                <li><a href="info.html">☾ Info</a></li>
                 <li><a href="mailto:lina.filipovich@gmail.com">♰ Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <main>
-        <a href="works.html" class="home-caption">
-            ICONOSTASIS — 2026
-        </a>
-    </main>
+    <!-- MAIN IMAGE CAPTION -->
+
+    <div class="home-caption caption-primary">
+
+        <div class="caption-title">
+            ICONOSTASIS, 2026
+        </div>
+
+        <div class="caption-details">
+            Leaded stained glass, steel, LED — 235 × 313 × 63 cm
+        </div>
+
+        <div class="caption-exhibition">
+            Exhibition view: <i>Boccaccesco</i>, Galerie Vivienne,<br>
+            Académie des beaux-arts, Paris, 2026.
+        </div>
+
+    </div>
+
+    <!-- SECOND IMAGE CAPTION -->
+
+    <div class="home-caption caption-secondary">
+
+        <div class="caption-title">
+            PARADISE, 2022
+        </div>
+
+        <div class="caption-details">
+            Patchwork in recycled textiles, embroidery — 160 × 134 cm
+        </div>
+
+        <div class="caption-exhibition">
+            Exhibition view: <i>Apocryphal Ethics</i>,<br>
+            Chapelle Notre-Dame-des-Grâces, Roure, France, 2025.
+        </div>
+
+    </div>
+
+    <!-- INSTAGRAM -->
 
     <a href="https://www.instagram.com/linafilipovich/"
        target="_blank"
-       rel="noopener"
+       rel="noopener noreferrer"
        aria-label="Instagram"
        class="corner-cross">☦</a>
 
-    <div id="red-bg-photo"></div>
+    <!-- INTERACTION -->
 
     <script>
-        const title = document.querySelector('header h1');
-        const redPhoto = document.getElementById('red-bg-photo');
 
-        if (window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) {
-            title.addEventListener('mouseenter', () => {
-                document.body.classList.add('invert-colors');
-                redPhoto.style.opacity = '1';
-            });
+        const headerTitle = document.querySelector('header h1');
 
-            title.addEventListener('mouseleave', () => {
-                document.body.classList.remove('invert-colors');
-                redPhoto.style.opacity = '0';
-            });
-        }
+        headerTitle.addEventListener('mouseenter', () => {
+            document.body.classList.add('invert-colors');
+        });
+
+        headerTitle.addEventListener('mouseleave', () => {
+            document.body.classList.remove('invert-colors');
+        });
+
+        headerTitle.addEventListener('click', () => {
+            if (window.matchMedia('(hover: none)').matches) {
+                document.body.classList.toggle('invert-colors');
+            }
+        });
+
     </script>
 
 </body>
 </html>
+
 
