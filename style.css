@@ -165,31 +165,28 @@ body.fullscreen-home {
    BLEACHED / GHOST MODE
 ======================================== */
 
+
 #red-bg-photo {
     position: fixed;
     inset: 0;
 
     background:
         linear-gradient(
-            rgba(235, 238, 245, 0.45),
-            rgba(235, 238, 245, 0.45)
+            rgba(215, 230, 255, 0.60),
+            rgba(215, 230, 255, 0.60)
         ),
         url('image3.jpg') center center / cover no-repeat;
 
     filter:
-        grayscale(60%)
-        saturate(70%)
-        brightness(1.20)
-        contrast(0.80);
+        grayscale(70%)
+        saturate(65%)
+        brightness(1.25)
+        contrast(0.85);
 
     opacity: 0;
     pointer-events: none;
     transition: opacity 0.8s ease;
     z-index: -1;
-}
-
-body.invert-colors #red-bg-photo {
-    opacity: 1;
 }
 
 /* ========================================
