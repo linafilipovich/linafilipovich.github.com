@@ -1,166 +1,170 @@
-@font-face {
-  font-family: 'Bitcount Grid Double';
-  src: url('fonts/BitcountGridDouble-Regular.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
+Ensuite, ouvre ou crée le fichier style.css dans la même branche.
+
+:root {
+    --background: #f5f5f2;
+    --foreground: #111111;
+    --margin: 24px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
-  padding: 40px;
-  background: #000;
-  color: #fff;
-  font-family: 'IBM Plex Mono', monospace;
-  transition: none !important;
-  overflow-x: hidden;
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    line-height: 1.4;
 }
 
-/* Заголовок */
-header h1 {
-  font-family: 'Bitcount Grid Double', monospace;
-  font-size: 86px;
-  margin-bottom: 20px;
-  cursor: pointer;
-  background-color: transparent;
+a {
+    color: inherit;
+    text-decoration: none;
 }
 
-/* Подсветка заголовка при инвертированных цветах */
-body.invert-colors header h1 {
-  color: #fff !important;
-  background-color: transparent !important;
-  text-shadow:
-    0 0 10px #fff,
-    0 0 20px #fff,
-    0 0 30px #fff,
-    0 0 40px #fff;
+a:hover {
+    text-decoration: underline;
 }
 
-
-/* Меню */
-nav ul {
-  list-style: none;
-  padding: 0;
-  margin-bottom: 45px;
+::selection {
+    background: #111111;
+    color: #ffffff;
 }
 
-nav li {
-  display: inline;
-  margin-right: 20px;
+/* HEADER */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--background);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px var(--margin);
+    border-bottom: 1px solid #111111;
 }
 
-nav a {
-  color: #fff;
-  text-decoration: underline;
-  background-color: transparent;
+.identity {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
 }
 
-nav a:hover,
-nav a:visited {
-  color: #fff;
+nav {
+    display: flex;
+    gap: 24px;
+    font-size: 12px;
 }
 
-nav a:active {
-  color: red;
+nav .active {
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
-/* Текст описания */
-main p {
-  font-size: 13px;
-  line-height: 1.3;
-  max-width: 700px;
-  margin-bottom: 12px;
-  background-color: transparent;
+/* INDEX */
+
+main {
+    padding: var(--margin);
 }
 
-/* Крестик в углу */
-.corner-cross {
-  position: fixed;
-  bottom: 40px;
-  right: 40px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 80px;
-  color: #fff;
-  text-decoration: none;
-  background-color: transparent;
-  z-index: 10;
+.section-title {
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    margin-bottom: 24px;
 }
 
-.corner-cross:active {
-  color: red;
+/* PROJECTS */
+
+.works {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    row-gap: 40px;
 }
 
-/* Класс для инвертированных цветов */
-body.invert-colors {
-  color: #fff !important;
-  background-color: #000 !important;
+.project {
+    min-width: 0;
 }
 
-body.invert-colors * {
-  background-color: transparent !important;
-  color: #fff !important;
+.project:first-child {
+    grid-column: 1 / -1;
 }
 
-body.invert-colors nav a,
-body.invert-colors .corner-cross {
-  color: #fff !important;
+.project img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #dededb;
 }
 
-/* Фоновое фото с красным фильтром */
-#red-bg-photo {
-  position: fixed;
-  top: 0; left: 0;
-  width: 100vw;
-  height: 100vh;
-  background:
-    linear-gradient(rgba(255, 0, 0, 0.75), rgba(255, 0, 0, 0.75)),
-    url('/image2.jpg') center center / cover no-repeat;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.5s ease;
-  z-index: -1;
+.project:first-child img {
+    aspect-ratio: 16 / 9;
 }
 
-/* Эффект шума поверх фото */
-#red-bg-photo::after {
-  content: "";
-  position: absolute;
-  top: 0; left: 0;
-  width: 100%; height: 100%;
-  background: repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.02) 0px,
-      rgba(255, 255, 255, 0.02) 1px,
-      transparent 1px,
-      transparent 2px
-  ),
-  repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.02) 0px,
-      rgba(255, 255, 255, 0.02) 1px,
-      transparent 1px,
-      transparent 2px
-  );
-  mix-blend-mode: overlay;
-  opacity: 0.15;
-  pointer-events: none;
+.project-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 15px;
+    padding-top: 8px;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
 }
 
-/* Белое свечение под мышью */
-#glow-dot {
-  position: fixed;
-  pointer-events: none;
-  width: 0;
-  height: 0;
-  border-radius: 25%;
-  background: transparent;
-  box-shadow:
-    0 0 10px 10px rgba(255, 255, 255, 0.7),
-    0 0 25px 20px rgba(255, 255, 255, 0.5),
-    0 0 40px 35px rgba(255, 255, 255, 0.3),
-    0 0 60px 55px rgba(255, 255, 255, 0.15),
-    0 0 80px 75px rgba(255, 255, 255, 0.07);
-  opacity: 0;
-  transition: opacity 0.3s ease;
-  transform: translate(-50%, -50%);
-  z-index: 9999;
+.project:hover .project-caption {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #111111;
+    margin-top: 60px;
+    padding: 18px var(--margin);
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    :root {
+        --margin: 14px;
+    }
+
+    header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .works {
+        grid-template-columns: 1fr;
+        row-gap: 28px;
+    }
+
+    .project:first-child img {
+        aspect-ratio: 4 / 3;
+    }
+
+    .identity {
+        font-size: 16px;
+    }
 }
