@@ -18,7 +18,7 @@
 :root {
     --background: #000;
     --foreground: #fff;
-    --accent: #ff0000;
+    --accent: #7185ff;
     --margin: 30px;
 }
 
@@ -59,7 +59,7 @@ a:focus-visible {
 }
 
 ::selection {
-    background: red;
+    background: #192d80;
     color: white;
 }
 
@@ -114,7 +114,7 @@ nav a:hover {
 }
 
 nav a:active {
-    color: red;
+    color: var(--accent);
 }
 
 /* ========================================
@@ -191,7 +191,7 @@ body.fullscreen-home {
 }
 
 .fullscreen-home nav a:active {
-    color: red;
+    color: var(--accent);
 }
 
 /* ========================================
@@ -330,7 +330,7 @@ footer {
 }
 
 .corner-cross:hover {
-    color: red;
+    color: var(--accent);
     mix-blend-mode: normal;
 }
 
@@ -340,7 +340,7 @@ footer {
 }
 
 /* ========================================
-   RED BACKGROUND
+   ULTRAMARINE BACKGROUND
 ======================================== */
 
 #red-bg-photo {
@@ -349,8 +349,8 @@ footer {
 
     background:
         linear-gradient(
-            rgba(255, 0, 0, 0.75),
-            rgba(255, 0, 0, 0.75)
+            rgba(25, 45, 128, 0.45),
+            rgba(25, 45, 128, 0.45)
         ),
         url('image2.jpg') center center / cover no-repeat;
 
@@ -364,15 +364,24 @@ body.invert-colors #red-bg-photo {
     opacity: 1;
 }
 
+/* ========================================
+   TITLE GLOW
+======================================== */
+
 body.invert-colors header h1,
 body.fullscreen-home.invert-colors header h1 {
     color: white;
+
     text-shadow:
         0 0 10px #fff,
         0 0 20px #fff,
         0 0 30px #fff,
         0 0 40px #fff;
 }
+
+/* ========================================
+   TEXTURE OVER BACKGROUND
+======================================== */
 
 #red-bg-photo::after {
     content: "";
@@ -515,12 +524,20 @@ body.fullscreen-home.invert-colors header h1 {
     }
 }
 
+/* ========================================
+   TOUCH DEVICES
+======================================== */
+
 @media (hover: none), (pointer: coarse) {
 
     #glow-dot {
         display: none;
     }
 }
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -533,3 +550,4 @@ body.fullscreen-home.invert-colors header h1 {
         display: none;
     }
 }
+
