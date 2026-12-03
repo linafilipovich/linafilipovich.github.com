@@ -69,7 +69,7 @@ header {
 
 header h1 {
     font-family: 'Bitcount Grid Double', monospace;
-    font-size: clamp(32px, 7vw, 86px);
+    font-size: clamp(30px, 4vw, 58px);
     font-weight: normal;
     line-height: 1.1;
     margin: 0 0 25px;
@@ -84,7 +84,7 @@ header h1 a {
 }
 
 body.invert-colors header h1 {
-    color: #fff;
+    color: white;
     text-shadow:
         0 0 10px #fff,
         0 0 20px #fff,
@@ -149,17 +149,46 @@ body.fullscreen-home {
     pointer-events: none;
 }
 
-.fullscreen-home nav ul {
-    margin-bottom: 0;
+/* ========================================
+   FULLSCREEN HEADER
+======================================== */
+
+.fullscreen-home header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
 }
 
 .fullscreen-home header h1 {
+    font-size: clamp(30px, 4vw, 58px);
+    margin: 0;
+    width: fit-content;
+    flex-shrink: 0;
     text-shadow: 0 1px 8px rgba(0, 0, 0, 0.4);
 }
 
+.fullscreen-home nav ul {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 0;
+}
+
 .fullscreen-home nav a {
+    font-size: 15px;
+    white-space: nowrap;
     text-shadow: 0 1px 5px rgba(0, 0, 0, 0.7);
 }
+
+.fullscreen-home nav a:hover {
+    color: red;
+}
+
+/* ========================================
+   HOME CAPTION
+======================================== */
 
 .home-caption {
     position: fixed;
@@ -332,20 +361,21 @@ body.invert-colors #red-bg-photo {
     position: absolute;
     inset: 0;
 
-    background: repeating-linear-gradient(
-        0deg,
-        rgba(255, 255, 255, 0.02) 0px,
-        rgba(255, 255, 255, 0.02) 1px,
-        transparent 1px,
-        transparent 2px
-    ),
-    repeating-linear-gradient(
-        90deg,
-        rgba(255, 255, 255, 0.02) 0px,
-        rgba(255, 255, 255, 0.02) 1px,
-        transparent 1px,
-        transparent 2px
-    );
+    background:
+        repeating-linear-gradient(
+            0deg,
+            rgba(255, 255, 255, 0.02) 0px,
+            rgba(255, 255, 255, 0.02) 1px,
+            transparent 1px,
+            transparent 2px
+        ),
+        repeating-linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.02) 0px,
+            rgba(255, 255, 255, 0.02) 1px,
+            transparent 1px,
+            transparent 2px
+        );
 
     mix-blend-mode: overlay;
     opacity: 0.15;
@@ -353,7 +383,7 @@ body.invert-colors #red-bg-photo {
 }
 
 /* ========================================
-   CURSOR GLOW — WORKS AND INFO
+   CURSOR GLOW
 ======================================== */
 
 #glow-dot {
@@ -382,6 +412,29 @@ body.invert-colors #red-bg-photo {
 }
 
 /* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .fullscreen-home header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .fullscreen-home nav ul {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 15px 20px;
+    }
+
+    .fullscreen-home nav a {
+        font-size: 13px;
+    }
+}
+
+/* ========================================
    MOBILE
 ======================================== */
 
@@ -391,9 +444,17 @@ body.invert-colors #red-bg-photo {
         --margin: 18px;
     }
 
+    header h1,
+    .fullscreen-home header h1 {
+        font-size: clamp(26px, 7vw, 42px);
+    }
+
     header h1 {
-        font-size: clamp(28px, 7.5vw, 52px);
         margin-bottom: 22px;
+    }
+
+    .fullscreen-home header h1 {
+        margin: 0;
     }
 
     nav ul {
@@ -401,7 +462,8 @@ body.invert-colors #red-bg-photo {
         margin-bottom: 35px;
     }
 
-    nav a {
+    nav a,
+    .fullscreen-home nav a {
         font-size: 12px;
     }
 
@@ -436,6 +498,7 @@ body.invert-colors #red-bg-photo {
 }
 
 @media (hover: none), (pointer: coarse) {
+
     #glow-dot {
         display: none;
     }
@@ -451,64 +514,6 @@ body.invert-colors #red-bg-photo {
     #red-bg-photo {
         display: none;
     }
-   
-/* REFINED FULLSCREEN HEADER */
-
-.fullscreen-home header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
 }
 
-.fullscreen-home header h1 {
-    font-size: clamp(30px, 4vw, 58px);
-    margin: 0;
-    width: fit-content;
-    flex-shrink: 0;
-}
-
-.fullscreen-home nav ul {
-    display: flex;
-    justify-content: flex-end;
-    gap: 24px;
-    margin: 0;
-}
-
-.fullscreen-home nav a {
-    font-size: 15px;
-    white-space: nowrap;
-}
-
-/* TABLET AND MOBILE */
-
-@media (max-width: 1000px) {
-
-    .fullscreen-home header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-    }
-
-    .fullscreen-home nav ul {
-        justify-content: flex-start;
-        flex-wrap: wrap;
-        gap: 15px 20px;
-    }
-
-    .fullscreen-home nav a {
-        font-size: 13px;
-    }
-
-}
-
-@media (max-width: 700px) {
-
-    .fullscreen-home header h1 {
-        font-size: clamp(26px, 7vw, 42px);
-    }
-
-}
-
-}
 
