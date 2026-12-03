@@ -1,72 +1,191 @@
+
+Chargement des messages plus anciens…
+j'aime ces 3 : https://afterhours.zone https://margotanquezbariseau.com/about/ https://www.baptisteleroux.net/info
+Ces trois références me donnent une meilleure idée de la direction que tu souhaites prendre. Je pense qu'il faut conserver une dimension artistique, singulière et expérimentale, plutôt que créer un site de portfolio trop conventionnel.
+L'objectif serait de trouver un équilibre entre ton univers visuel et une navigation suffisamment claire pour les galeristes, les collectionneurs et les commissaires d'exposition.
+Ce que je retiendrais de chaque référence
+Site
+Ce que je reprendrais
+After Hours
+L'identité underground, le vocabulaire graphique indépendant, la navigation Index / Info.
+Margot Anquez Bariseau
+L'organisation Works / Agenda / À propos, le bilinguisme et la lisibilité des informations professionnelles.
+Baptiste Leroux
+La structuration du CV, les liens vers les institutions, les PDF téléchargeables et les informations de contact.
+J'ai pu consulter le contenu et la structure des trois sites, mais pas leur rendu graphique complet.
+La direction que je prendrais pour toi
+LINA FILIPOVICH
+✳
+Index
+Works
+Sound
+Live
+Info
+Suzann Victor "See Like A Heretic" Exhibition | Hypebeast
+
+ICONOSTASIS, 2026
+01 — 12
+Zhanna Kadyrova | Artist | Galleria Continua
+
+Fragments, 2026
+Rencontre avec l'artiste Lucien Murat
+
+Textile works
+Paris, FR © 2026
+Contact ↗
+Maquette indicative avec des images de référence, et non tes œuvres.
+Je partirais sur une esthétique assez radicale :
+Fond blanc cassé ou gris très clair.
+Typographie monospace ou néo-grotesque.
+Photographies sans encadrement.
+Quelques symboles typographiques singuliers, comme sur ton site actuel.
+Liens soulignés, presque dans une esthétique du web des années 2000.
+Pas de coins arrondis, d'ombres ou d'effets décoratifs.
+La structure
+Index — sélection visuelle des projets récents.
+Works — archive des œuvres et installations, avec année, matériaux, dimensions et contexte d'exposition.
+Sound — discographie, compositions, mixes et collaborations.
+Live — performances et documentation vidéo.
+Info — biographie, CV, presse, contact et portfolio PDF.
+Je ne séparerais pas ton identité de plasticienne de celle de musicienne en deux sites. Cette interdisciplinarité fait justement partie de ta singularité.
+Pour moi, le meilleur résultat serait l'esprit underground d'After Hours avec la rigueur professionnelle des deux autres sites.
+Envoie-moi quelques captures des trois sites, particulièrement des éléments graphiques qui te plaisent. On pourra ensuite définir précisément la typographie, le menu et la mise en page avant de commencer à coder dans ta branche new-design.
+s'il faut choisir un seul lequel
+Je choisirais After Hours.
+C'est la référence qui me semble la plus cohérente avec ton identité artistique, pour plusieurs raisons :
+Elle correspond davantage à ton univers expérimental, underground et radical.
+Elle permet de réunir naturellement les arts visuels et la musique.
+Elle offre une alternative au portfolio classique d'artiste contemporain.
+Elle peut donner à ton site une véritable personnalité, au-delà de sa fonction professionnelle.
+Baptiste Leroux serait mon deuxième choix, pour sa sobriété institutionnelle. Margot Anquez Bariseau me semble une référence intéressante surtout pour l'organisation des contenus.
+Pour toi, je chercherais à créer un site qui ressemble davantage à une plateforme artistique indépendante qu'à un simple portfolio. Avec néanmoins une présentation très rigoureuse des œuvres, de leurs dimensions, des matériaux et des contextes d'exposition.
+Je choisirais donc After Hours comme référence principale, sans la copier littéralement. Mon choix repose sur l'identité et la structure des sites, puisque je n'ai pas pu examiner intégralement leur rendu graphique.
+ok fait moi alors index et style pour ressembler a ca
+Oui. Je te propose de commencer avec deux fichiers, index.html et style.css, dans ta branche new-design.
+Je vais privilégier une esthétique underground et éditoriale inspirée d'After Hours : navigation discrète, typographie brute, images au premier plan, fond clair et liens soulignés. Le site sera en anglais pour faciliter sa consultation internationale.
+J'ai repris la logique de navigation INDEX / INFO / LIVE d'After Hours, en l'adaptant à ta pratique. Je n'ai toutefois pas accès à son rendu graphique intégral : cette première version est donc une interprétation, pas une reproduction exacte.
+1. index.html
+Dans GitHub, sélectionne bien la branche new-design, ouvre index.html et remplace son contenu par ceci :
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lina Filipovich</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Lina Filipovich — visual artist and musician based in Paris.">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
-        <h1>Lina Filipovich</h1>
+        <a class="identity" href="index.html">
+            LINA FILIPOVICH
+        </a>
+
         <nav>
-            <ul>
-                <li><a href="Lina_Filipovich_Portfolio_2027.pdf" target="_blank">𖤐 Portfolio</a></li>
-                <li><a href="https://linafilipovich.bandcamp.com/music">★ Releases</a></li>
-                <li><a href="Lina_Filipovich_CV_2027.pdf" target="_blank">☾ CV</a></li>
-                <li><a href="mailto:lina.filipovich@gmail.com">♰ Contact</a></li>
-            </ul>
+            <a href="index.html" class="active">INDEX</a>
+            <a href="sound.html">SOUND</a>
+            <a href="live.html">LIVE</a>
+            <a href="info.html">INFO</a>
         </nav>
     </header>
 
     <main>
-        <section>
-            <p>Lina Filipovich is a multidisciplinary artist and musician born in Minsk, Belarus, and based in Paris. Working across stained glass, textiles, installation, performance, electronic music and moving image, her work explores the deconstruction of religious iconography through a feminist and post-religious lens.</p>
 
-            <p>The work of Lina Filipovich reclaims religious, political, and cultural symbols, transforming them into tools of resistance, reinterpretation, and feminist mythmaking.</p>
+        <div class="section-title">
+            SELECTED WORKS — 2022–2026
+        </div>
 
-            <p>Rather than rejecting these visual languages entirely, Lina inhabits an in-between space, where appropriation becomes a strategy to expose and destabilize systems of patriarchal and authoritarian power while opening them to new, subjective meanings.</p>
+        <section class="works">
 
-            <p>A graduate of the École nationale supérieure d’arts de Paris-Cergy, Filipovich is a member of the Paris-based artist collective Non Étoile.</p>
+            <article class="project">
+                <a href="iconostasis.html">
+                    <img src="images/iconostasis.jpg"
+                         alt="Iconostasis, stained glass installation"
+                         fetchpriority="high">
 
-            <p>She has undertaken residencies at Villa Dufraine (Académie des beaux-arts), Abbaye de Maubuisson and Budapest Gallery in collaboration with the Institut français in Hungary. She is a recipient of the Prix Carré sur Seine × Art Contest.</p>
+                    <div class="project-caption">
+                        <span>ICONOSTASIS</span>
+                        <span>2026</span>
+                    </div>
+                </a>
+            </article>
 
-            <p>Her work has been presented at the 69th Salon de Montrouge, the Bibliothèque nationale de France, Galerie Vivienne (Académie des beaux-arts), Centre Wallonie-Bruxelles, IRCAM–Centre Pompidou, Haus der Kulturen der Welt in Berlin, Budapest Gallery and Atoma Art Center in Brussels, among others.</p>
+            <article class="project">
+                <a href="fragments.html">
+                    <img src="images/fragments.jpg"
+                         alt="Fragments, stained glass sculptures"
+                         loading="lazy">
 
-            <p>Her musical work, combining experimental electronics with deconstructed liturgical and classical compositions, has been released internationally on labels including Time Released Sound (US), Umor Rex (Mexico), Blank Mind (UK), Central Processing Unit (UK) and Hundebiss (Italy).</p>
+                    <div class="project-caption">
+                        <span>FRAGMENTS</span>
+                        <span>2026</span>
+                    </div>
+                </a>
+            </article>
 
-            <p>Her work has been featured in publications including Le Quotidien de l’Art, T Magazine, Coeval Magazine, PARKETT, Connaissance des Arts, The Quietus, DJ Mag, Electronic Sound and Bandcamp Daily.</p>
+            <article class="project">
+                <a href="fallen-star.html">
+                    <img src="images/fallen-star.jpg"
+                         alt="Fallen Star, film"
+                         loading="lazy">
+
+                    <div class="project-caption">
+                        <span>FALLEN STAR</span>
+                        <span>2025</span>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project">
+                <a href="goddesses.html">
+                    <img src="images/goddesses.jpg"
+                         alt="And You Will Be Like Goddesses"
+                         loading="lazy">
+
+                    <div class="project-caption">
+                        <span>AND YOU WILL BE LIKE GODDESSES</span>
+                        <span>2025</span>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project">
+                <a href="newest-testament.html">
+                    <img src="images/newest-testament.jpg"
+                         alt="Newest Testament, textile work"
+                         loading="lazy">
+
+                    <div class="project-caption">
+                        <span>NEWEST TESTAMENT</span>
+                        <span>2023</span>
+                    </div>
+                </a>
+            </article>
+
+            <article class="project">
+                <a href="paradise.html">
+                    <img src="images/paradise.jpg"
+                         alt="Paradise, textile work"
+                         loading="lazy">
+
+                    <div class="project-caption">
+                        <span>PARADISE</span>
+                        <span>2022</span>
+                    </div>
+                </a>
+            </article>
+
         </section>
+
     </main>
 
-    <a href="https://www.instagram.com/linafilipovich?igsh=ZGV6b29qZTRocnMz&utm_source=qr" target="_blank" class="corner-cross">☦</a>
+    <footer>
+        <span>© LINA FILIPOVICH 2026</span>
+        <a href="info.html">CONTACT ↗</a>
+    </footer>
 
-    <div id="red-bg-photo"></div>
-    <div id="glow-dot"></div>
-
-    <script>
-      const headerTitle = document.querySelector('header h1');
-      const glowDot = document.getElementById('glow-dot');
-      const redBgPhoto = document.getElementById('red-bg-photo');
-
-      headerTitle.addEventListener('mouseenter', () => {
-        document.body.classList.add('invert-colors');
-        redBgPhoto.style.opacity = '1';
-      });
-
-      headerTitle.addEventListener('mouseleave', () => {
-        document.body.classList.remove('invert-colors');
-        redBgPhoto.style.opacity = '0';
-      });
-
-      window.addEventListener('mousemove', e => {
-        glowDot.style.left = e.clientX + 'px';
-        glowDot.style.top = e.clientY + 'px';
-        glowDot.style.opacity = 1;
-      });
-
-      window.addEventListener('mouseout', () => {
-        glowDot.style.opacity = 0;
-      });
-    </script>
 </body>
 </html>
