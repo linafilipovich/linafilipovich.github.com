@@ -506,6 +506,15 @@ footer {
 
     #red-bg-photo {
         transition: none;
-    }
+    }/* Caption color transition */
+
+.fullscreen-home .home-caption {
+    transition: color 0.8s ease, text-shadow 0.8s ease;
+}
+
+body.fullscreen-home.invert-colors .home-caption {
+    color: #000;
+    text-shadow: none;
+}
 }
 
