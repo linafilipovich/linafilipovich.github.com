@@ -518,23 +518,57 @@ body.fullscreen-home.invert-colors .home-caption {
     color: #000;
     text-shadow: none;
 }
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
+/* FINAL HOMEPAGE REFINEMENTS */
 
-    #red-bg-photo {
-        transition: none;
-    }
+.fullscreen-home header h1 {
+    -webkit-text-stroke: 0.25px currentColor;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.6);
 }
 
-/* Caption color transition */
-
 .fullscreen-home .home-caption {
-    transition: color 0.8s ease, text-shadow 0.8s ease;
+    left: var(--margin);
+    bottom: var(--margin);
+    max-width: 290px;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.fullscreen-home .corner-cross {
+    right: var(--margin);
+    bottom: var(--margin);
 }
 
 body.fullscreen-home.invert-colors .home-caption {
     color: #000;
     text-shadow: none;
+}
+
+/* MOBILE REFINEMENTS */
+
+@media (max-width: 700px) {
+
+    .fullscreen-home header {
+        gap: 20px;
+    }
+
+    .fullscreen-home header h1 {
+        font-size: clamp(24px, 7vw, 36px);
+    }
+
+    .fullscreen-home nav ul {
+        gap: 12px 18px;
+    }
+
+    .fullscreen-home .home-caption {
+        max-width: min(250px, calc(100% - 85px));
+        font-size: 10px;
+    }
+
+    .fullscreen-home .corner-cross {
+        font-size: 40px;
+    }
+
+    .home-background {
+        background-position: 60% center;
+    }
 }
