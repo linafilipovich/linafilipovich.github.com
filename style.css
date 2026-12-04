@@ -876,3 +876,59 @@ body.project-page {
     .project-page .project-information h2 { font-size: 20px; }
     .project-page .project-gallery img { max-height: none; }
 }
+/* PROJECT PAGE REFINEMENTS */
+
+.project-page .project-information {
+    font-weight: 400;
+    scrollbar-width: thin;
+    scrollbar-color: #444 #000;
+}
+
+.project-page .project-description {
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.project-page .project-description .text-credit {
+    color: #aaa;
+    font-size: 11px;
+    font-style: italic;
+}
+
+.project-page .project-metadata p + p {
+    margin-top: 18px;
+}
+
+.project-page .project-gallery figure {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: fit-content;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0 auto;
+}
+
+.project-page .project-gallery img {
+    width: auto;
+    max-width: 100%;
+    max-height: 86vh;
+    margin: 0;
+}
+
+.project-page .project-gallery figcaption {
+    display: block;
+    text-align: left;
+    max-width: 100%;
+}
+
+.project-page .project-end {
+    font-size: 11px;
+    color: #aaa;
+}
+
+@media (max-width: 760px) {
+    .project-page .project-gallery img {
+        max-height: none;
+    }
+}
