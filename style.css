@@ -1320,3 +1320,20 @@ body.project-page {
         position: static;
     }
 }
+/* BACK TO WORKS */
+
+.project-page .back-to-works {
+    display: block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    font-weight: 400;
+    color: #999;
+    text-decoration: none;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    transition: color 0.3s ease;
+}
+
+.project-page .back-to-works:hover {
+    color: #fff;
+}
