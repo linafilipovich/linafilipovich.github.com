@@ -1005,3 +1005,31 @@ body.project-page {
 .project-page .project-information::-webkit-scrollbar-track {
     background: transparent;
 }
+/* MINIMAL PROJECT METADATA */
+
+.project-page .project-metadata {
+    margin-top: 30px;
+    margin-bottom: 35px;
+}
+
+.project-page .project-metadata p + p {
+    margin-top: 18px;
+}
+
+.project-page .project-context {
+    margin-top: 30px;
+}
+
+.project-page .project-context p {
+    color: #aaa;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.project-page .project-description {
+    margin-top: 35px;
+}
+
+.project-page .project-description h3 {
+    margin-bottom: 15px;
+}
