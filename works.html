@@ -1,153 +1,147 @@
 
-/* =========================================
-   WORKS — PROJECT INDEX
-========================================= */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-.works-page {
-    background: #000;
-    color: #fff;
-    min-height: 100vh;
-}
+    <title>Works — Lina Filipovich</title>
 
-.works-page header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-    margin-bottom: 65px;
-}
+    <link rel="stylesheet" href="style.css">
+</head>
 
-.works-page header h1 {
-    margin: 0;
-    flex-shrink: 0;
-}
+<body class="works-page">
 
-.works-page header h1 a {
-    color: #fff;
-    text-decoration: none;
-}
+    <header>
+        <h1><a href="index.html">Lina Filipovich</a></h1>
 
-.works-page nav ul {
-    display: flex;
-    justify-content: flex-end;
-    flex-wrap: wrap;
-    gap: 24px;
-    margin: 0;
-}
+        <nav>
+            <ul>
+                <li><a href="works.html">𖤐 Works</a></li>
+                <li><a href="https://linafilipovich.bandcamp.com/music">★ Sound</a></li>
+                <li><a href="info.html">☾ Info</a></li>
+                <li><a href="mailto:lina.filipovich@gmail.com">♰ Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-.works-page nav a {
-    font-size: 15px;
-    font-weight: normal;
-}
+    <main class="project-grid">
 
-/* PROJECT GRID */
+        <article class="project">
+            <a href="iconostasis.html">
+                <img src="images/iconostasis-cover.jpg" alt="Iconostasis">
+                <div class="project-caption">
+                    <span>ICONOSTASIS</span>
+                    <span>2026</span>
+                </div>
+            </a>
+        </article>
 
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
-    align-items: start;
-    padding-bottom: 100px;
-}
+        <article class="project">
+            <a href="apocryphal-ethics.html">
+                <img src="images/apocryphal-ethics-cover.jpg" alt="Apocryphal Ethics">
+                <div class="project-caption">
+                    <span>APOCRYPHAL ETHICS</span>
+                    <span>2022–2025</span>
+                </div>
+            </a>
+        </article>
 
-.project-column {
-    display: flex;
-    flex-direction: column;
-    gap: 40px;
-    min-width: 0;
-}
+        <article class="project">
+            <a href="montrouge.html">
+                <img src="images/montrouge-cover.jpg" alt="Salon de Montrouge">
+                <div class="project-caption">
+                    <span>69TH SALON DE MONTROUGE</span>
+                    <span>2026</span>
+                </div>
+            </a>
+        </article>
 
-.project {
-    min-width: 0;
-}
+        <article class="project">
+            <a href="magnificat.html">
+                <img src="images/magnificat-cover.jpg" alt="Magnificat">
+                <div class="project-caption">
+                    <span>MAGNIFICAT — HAUNTED HOUSE</span>
+                    <span>2026</span>
+                </div>
+            </a>
+        </article>
 
-.project a {
-    display: block;
-    color: #fff;
-    text-decoration: none;
-}
+        <article class="project">
+            <a href="masses.html">
+                <img src="images/masses-cover.jpg" alt="Masses">
+                <div class="project-caption">
+                    <span>MASSES / MAGNIFICAT</span>
+                    <span>2026</span>
+                </div>
+            </a>
+        </article>
 
-.project img {
-    display: block;
-    width: 100%;
-    height: auto;
-    transition: opacity 0.4s ease;
-}
+        <article class="project">
+            <a href="fallen-star.html">
+                <img src="images/fallen-star-cover.jpg" alt="Fallen Star">
+                <div class="project-caption">
+                    <span>FALLEN STAR</span>
+                    <span>2025</span>
+                </div>
+            </a>
+        </article>
 
-.project a:hover img {
-    opacity: 0.75;
-}
+        <article class="project">
+            <a href="les-absents.html">
+                <img src="images/les-absents-cover.jpg" alt="Les Absents">
+                <div class="project-caption">
+                    <span>LES ABSENTS</span>
+                    <span>2024</span>
+                </div>
+            </a>
+        </article>
 
-.project-caption {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 15px;
-    padding-top: 10px;
-    font-size: 11px;
-    font-weight: normal;
-    line-height: 1.4;
-}
+    </main>
 
-.project-caption span:last-child {
-    flex-shrink: 0;
-    color: #aaa;
-}
+    <a href="https://www.instagram.com/linafilipovich/"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Instagram"
+       class="corner-cross">☦</a>
 
-/* TABLET */
+    <script>
+        const grid = document.querySelector('.project-grid');
+        const projects = [...grid.children];
 
-@media (max-width: 1000px) {
+        let previousColumns = 0;
 
-    .works-page header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-        margin-bottom: 40px;
-    }
+        function layoutProjects() {
+            const columns = window.innerWidth <= 650 ? 1 :
+                            window.innerWidth <= 1000 ? 2 : 3;
 
-    .works-page nav ul {
-        justify-content: flex-start;
-        gap: 15px 20px;
-    }
+            if (columns === previousColumns) return;
 
-    .works-page nav a {
-        font-size: 13px;
-    }
+            previousColumns = columns;
 
-    .project-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px;
-    }
-}
+            grid.style.gridTemplateColumns =
+                `repeat(${columns}, minmax(0, 1fr))`;
 
-/* MOBILE */
+            grid.replaceChildren();
 
-@media (max-width: 650px) {
+            const stacks = [];
 
-    .works-page header {
-        margin-bottom: 35px;
-    }
+            for (let i = 0; i < columns; i++) {
+                const column = document.createElement('div');
+                column.className = 'project-column';
+                grid.appendChild(column);
+                stacks.push(column);
+            }
 
-    .works-page nav a {
-        font-size: 12px;
-    }
+            projects.forEach((project, i) => {
+                stacks[i % columns].appendChild(project);
+            });
+        }
 
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
+        layoutProjects();
+        window.addEventListener('resize', layoutProjects);
+    </script>
 
-    .project-column {
-        gap: 30px;
-    }
-
-    .project-caption {
-        font-size: 10px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .project img {
-        transition: none;
-    }
-}
+</body>
+</html>
 
