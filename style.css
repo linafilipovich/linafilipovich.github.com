@@ -1123,3 +1123,8 @@ body.project-page {
     font-size: 23px;
     color: #ffffff;
 }
+.project-page .project-metadata > p i {
+    font-style: normal;
+    font-weight: 400;
+    color: #eeeeee;
+}
