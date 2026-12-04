@@ -1288,3 +1288,35 @@ body.project-page {
     }
 
 }
+/* ICONOSTASIS — Gallery spacing */
+
+.project-page .project-gallery,
+.project-page .iconostasis-gallery {
+    gap: 40px;
+}
+
+.project-page .gallery-diptych {
+    gap: 12px;
+}
+
+/* Sticky project title */
+
+.project-page .project-information h2 {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #000;
+    padding: 10px 0 15px;
+    margin-top: 0;
+}
+
+@media (max-width: 768px) {
+    .project-page .project-gallery,
+    .project-page .iconostasis-gallery {
+        gap: 24px;
+    }
+
+    .project-page .project-information h2 {
+        position: static;
+    }
+}
