@@ -1070,3 +1070,50 @@ body.project-page {
     font-weight: 300;
     color: #999;
 }
+/* PROJECT TYPOGRAPHIC HIERARCHY */
+
+.project-page .project-information h2 {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 23px;
+}
+
+.project-page .project-information .project-year {
+    color: #aaaaaa;
+    font-weight: 300;
+}
+
+.project-page .project-metadata > p {
+    color: #999999;
+    font-weight: 300;
+}
+
+.project-page .project-metadata > p i {
+    color: #eeeeee;
+    font-weight: 400;
+}
+
+.project-page .project-context p {
+    color: #aaaaaa;
+    font-weight: 300;
+    font-size: 12px;
+}
+
+.project-page .project-description h3 {
+    color: #eeeeee;
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+}
+
+.project-page .project-description p {
+    color: #c4c4c4;
+    font-weight: 300;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.project-page .project-description .text-credit {
+    color: #999999;
+    font-size: 11px;
+}
