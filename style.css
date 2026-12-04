@@ -1171,3 +1171,120 @@ body.project-page {
     gap: 8px;
   }
 }
+/* ========================================
+   PROJECT PAGE — STICKY INFORMATION
+   ======================================== */
+
+body.project-page {
+    background: #000;
+    color: #fff;
+    height: auto;
+    overflow: visible;
+}
+
+.project-page .project-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+    gap: 40px;
+    align-items: start;
+    overflow: visible;
+    padding-bottom: 60px;
+}
+
+/* LEFT COLUMN */
+
+.project-page .project-information {
+    position: sticky;
+    top: 30px;
+    align-self: start;
+    width: 100%;
+    max-height: calc(100dvh - 60px);
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding-right: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #444 transparent;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.project-page .project-information h2 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* RIGHT COLUMN */
+
+.project-page .project-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    width: 100%;
+    min-width: 0;
+}
+
+.project-page .project-gallery figure {
+    width: 100%;
+    margin: 0;
+}
+
+.project-page .project-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+    margin: 0;
+}
+
+.project-page .project-gallery img.gallery-cover {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.project-page .project-gallery figcaption {
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* DIPTYCH */
+
+.project-page .gallery-diptych {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .project-page .project-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .project-page .project-information {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        padding-right: 0;
+    }
+
+    .project-page .project-gallery {
+        gap: 20px;
+    }
+
+    .project-page .project-gallery img.gallery-cover {
+        width: 100%;
+    }
+
+    .project-page .gallery-diptych {
+        gap: 10px;
+    }
+
+}
