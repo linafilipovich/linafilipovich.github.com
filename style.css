@@ -1378,7 +1378,7 @@ body.project-page {
 /* Selected press */
 
 .garden-page .project-gallery .press-cover {
-    width: 45%;
+    width: 55%;
     margin: 0 auto;
 }
 
@@ -1405,7 +1405,7 @@ body.project-page {
     }
 
     .garden-page .project-gallery .press-cover {
-        width: 70%;
+        width: 85%;
     }
 
     .garden-page .gallery-section-title {
