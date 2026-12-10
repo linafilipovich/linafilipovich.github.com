@@ -1351,3 +1351,64 @@ body.project-page {
         width: 100%;
     }
 }
+
+/* GARDEN OF KNOWLEDGE */
+
+.garden-page .gallery-section-title {
+    font-size: 13px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin: 55px 0 0;
+}
+
+/* Vertical performance video */
+
+.garden-page .project-gallery .performance-video {
+    width: 55%;
+    margin: 0 auto;
+}
+
+.garden-page .performance-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #000;
+}
+
+/* Selected press */
+
+.garden-page .project-gallery .press-cover {
+    width: 45%;
+    margin: 0 auto;
+}
+
+.garden-page .press-reference {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.garden-page .press-reference p {
+    margin: 0 0 10px;
+}
+
+.garden-page .press-reference a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .garden-page .project-gallery .performance-video {
+        width: 85%;
+    }
+
+    .garden-page .project-gallery .press-cover {
+        width: 70%;
+    }
+
+    .garden-page .gallery-section-title {
+        margin-top: 35px;
+    }
+}
