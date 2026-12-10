@@ -1504,3 +1504,43 @@ body.project-page {
     }
 
 }
+/* MASSES — YouTube preview */
+
+.masses-page .youtube-preview {
+    position: relative;
+    display: block;
+    width: 100%;
+    overflow: hidden;
+}
+
+.masses-page .youtube-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+}
+
+.masses-page .youtube-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.45);
+    color: #fff;
+    font-size: 24px;
+    transition: background 0.3s ease;
+}
+
+.masses-page .youtube-preview:hover img {
+    opacity: 0.8;
+}
+
+.masses-page .youtube-preview:hover .youtube-play {
+    background: rgba(0, 0, 0, 0.8);
+}
