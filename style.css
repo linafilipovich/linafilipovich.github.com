@@ -1412,3 +1412,57 @@ body.project-page {
         margin-top: 35px;
     }
 }
+/* HAUNTED HOUSE — gallery sizing */
+
+.haunted-page .project-gallery > figure {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.haunted-page .project-gallery .haunted-vertical {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.haunted-page .project-gallery figure img {
+    width: 100%;
+    height: auto;
+}
+
+.haunted-page .project-gallery .performance-video {
+    width: 55%;
+    margin: 0 auto;
+}
+
+.haunted-page .performance-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.haunted-page .gallery-diptych {
+    width: 100%;
+    gap: 15px;
+}
+
+.haunted-page .gallery-diptych figure {
+    width: 100%;
+    margin: 0;
+}
+
+.haunted-page .project-gallery figcaption {
+    width: 100%;
+    margin: 10px 0 0;
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    .haunted-page .project-gallery > figure,
+    .haunted-page .project-gallery .haunted-vertical {
+        width: 100%;
+    }
+
+    .haunted-page .project-gallery .performance-video {
+        width: 85%;
+    }
+}
