@@ -1337,3 +1337,17 @@ body.project-page {
 .project-page .back-to-works:hover {
     color: #fff;
 }
+/* Alignment of the centered image caption */
+
+.project-page .project-gallery figure:has(img.gallery-cover) figcaption {
+    width: 65%;
+    margin: 10px auto 0;
+    padding: 0;
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    .project-page .project-gallery figure:has(img.gallery-cover) figcaption {
+        width: 100%;
+    }
+}
