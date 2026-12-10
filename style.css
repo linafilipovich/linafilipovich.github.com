@@ -508,3 +508,81 @@ footer {
         transition: none;
     }
 }
+
+/* =========================================
+   MAGNIFICAT — HAUNTED HOUSE
+   ========================================= */
+
+/* Vertical photographs */
+
+.haunted-page .project-gallery .haunted-vertical {
+    width: 65%;
+    margin: 0 auto;
+}
+
+/* Performance videos */
+
+.haunted-page .project-gallery .performance-video {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.haunted-page .performance-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #000;
+}
+
+/* Diptych */
+
+.haunted-page .gallery-diptych {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+}
+
+.haunted-page .gallery-diptych figure {
+    width: 100%;
+    margin: 0;
+}
+
+/* Selected press */
+
+.haunted-page .gallery-section-title {
+    font-size: 13px;
+    margin: 50px 0 0;
+}
+
+.haunted-page .press-reference {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.haunted-page .press-reference p {
+    margin: 0 0 10px;
+}
+
+.haunted-page .press-reference a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .haunted-page .project-gallery .haunted-vertical,
+    .haunted-page .project-gallery .performance-video {
+        width: 100%;
+    }
+
+    .haunted-page .gallery-diptych {
+        gap: 10px;
+    }
+
+    .haunted-page .gallery-section-title {
+        margin-top: 35px;
+    }
+}
