@@ -1544,3 +1544,73 @@ body.project-page {
 .masses-page .youtube-preview:hover .youtube-play {
     background: rgba(0, 0, 0, 0.8);
 }
+
+/* FALLEN STAR */
+
+.fallen-star-page .fallen-video {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background: #000;
+}
+
+.fallen-star-page .fallen-video-cover {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: #000;
+    cursor: pointer;
+}
+
+.fallen-star-page .fallen-video-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.fallen-star-page .fallen-play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    font-size: 20px;
+    transition: background 0.2s ease;
+}
+
+.fallen-star-page .fallen-video-cover:hover .fallen-play-icon {
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.fallen-star-page .fallen-video iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.fallen-star-page .project-gallery figure.fallen-vertical {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.fallen-star-page .gallery-section-title {
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 800px) {
+    .fallen-star-page .project-gallery figure.fallen-vertical {
+        width: 100%;
+    }
+}
