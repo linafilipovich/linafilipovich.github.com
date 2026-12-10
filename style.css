@@ -1466,3 +1466,41 @@ body.project-page {
         width: 85%;
     }
 }
+/* MASSES / MAGNIFICAT */
+
+.masses-page .project-gallery figure.masses-vertical {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.masses-page .masses-youtube iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+}
+
+.masses-page .project-gallery figure.masses-video {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.masses-page .masses-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #000;
+}
+
+@media (max-width: 800px) {
+
+    .masses-page .project-gallery figure.masses-vertical {
+        width: 100%;
+    }
+
+    .masses-page .project-gallery figure.masses-video {
+        width: 85%;
+    }
+
+}
