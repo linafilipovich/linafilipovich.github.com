@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fallen Star | Lina Filipovich</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="project-page fallen-star-page">
+
+<header>
+    <h1><a href="index.html">Lina Filipovich</a></h1>
+    <nav>
+        <ul>
+            <li><a href="works.html">𖤐 Works</a></li>
+            <li><a href="https://linafilipovich.bandcamp.com/music">★ Sound</a></li>
+            <li><a href="info.html">☾ Info</a></li>
+            <li><a href="mailto:lina.filipovich@gmail.com">♰ Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="project-layout">
+
+    <aside class="project-information">
+
+        <h2>FALLEN STAR</h2>
+
+        <p class="project-year">
+            2025 — Performance, video and installation
+        </p>
+
+        <div class="project-metadata">
+
+            <p>
+                <strong><i>Fallen Star</i>, 2025</strong><br>
+                Performance documentation video, color, 11 min 34 s, sound, loop
+            </p>
+
+            <p>
+                Photographic documentation of the performance<br>
+                35 × 26 cm, 31 × 22 cm
+            </p>
+
+            <p>
+                Installation including video projection, photographic documentation, architectural models, and objects used during the performance (textile screen prints, candles, ribbons)
+            </p>
+
+            <div class="project-context">
+
+                <p>
+                    Performance: Memento Park, Budapest, Hungary, 2025.
+                </p>
+
+                <p>
+                    Exhibition: Budapest Gallery, Budapest, Hungary, 2025.
+                </p>
+
+                <p>
+                    Curated by Júlia Hermann.
+                </p>
+
+                <p>
+                    Production supported by Budapest Gallery, the Institut français in Hungary, and Memento Park.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="project-description">
+
+            <h3>ABOUT THE WORK</h3>
+
+            <p>
+                <i>Fallen Star</i> is a performance created during my residency in Budapest, with the support of the Institut français in Hungary and Budapest Gallery.
+            </p>
+
+            <p>
+                During the performance, I activate monuments in Memento Park, a site filled with propaganda statues from the socialist era. I transform the place into an esoteric zone, where the statues appear as relics of a fallen power, charged with residual energy.
+            </p>
+
+            <p>
+                The performance takes the form of a ritual of disobedience, using simple objects: candles, ribbons and red fabrics. Facing these figures of masculine authority, I perform quasi-liturgical gestures: touching the statues, encircling them with ribbons, lighting candles at their feet. I create an inverted star with red ribbon, transforming a sign of domination into a symbol of feminine and spiritual reappropriation, a gesture of contemporary witchcraft. The star becomes a portal between past and present, politics and magic.
+            </p>
+
+        </div>
+
+    </aside>
+
+    <section class="project-gallery">
+
+        <!-- VIDEO DOCUMENTATION -->
+
+        <figure>
+
+            <div class="fallen-video">
+
+                <button class="fallen-video-cover"
+                    type="button"
+                    aria-label="Play Fallen Star"
+                    onclick="playFallenStar(this)">
+
+                    <img src="images/fallen-star/fallen-star-video-cover.png"
+                         alt="Fallen Star — video still">
+
+                    <span class="fallen-play-icon">▶</span>
+
+                </button>
+
+            </div>
+
+            <figcaption>
+                <i>Fallen Star</i>, 2025 — Performance documentation video, 11 min 34 s.
+                <a href="https://youtu.be/mNoD3z8Xhp4"
+                   target="_blank"
+                   rel="noopener noreferrer">Watch on YouTube ↗</a>
+            </figcaption>
+
+        </figure>
+
+
+        <!-- PERFORMANCE DOCUMENTATION -->
+
+        <h3 class="gallery-section-title">
+            PERFORMANCE DOCUMENTATION
+        </h3>
+
+        <figure>
+            <img src="images/fallen-star/fallen-star-01.png"
+                 alt="Fallen Star — performance at Memento Park"
+                 loading="lazy">
+
+            <figcaption>
+                <i>Fallen Star</i> — Performance documentation, Memento Park, Budapest, Hungary, 2025.
+            </figcaption>
+        </figure>
+
+        <figure class="fallen-vertical">
+            <img src="images/fallen-star/fallen-star-02.jpg"
+                 alt="Fallen Star — performance documentation"
+                 loading="lazy">
+        </figure>
+
+        <figure>
+            <img src="images/fallen-star/fallen-star-03.png"
+                 alt="Fallen Star — intervention with red ribbon"
+                 loading="lazy">
+        </figure>
+
+        <figure>
+            <img src="images/fallen-star/fallen-star-04.png"
+                 alt="Fallen Star — ritual intervention"
+                 loading="lazy">
+        </figure>
+
+
+        <!-- EXHIBITION VIEWS -->
+
+        <h3 class="gallery-section-title">
+            EXHIBITION VIEWS
+        </h3>
+
+        <figure class="fallen-vertical">
+            <img src="images/fallen-star/fallen-star-05.jpg"
+                 alt="Fallen Star — installation at Budapest Gallery"
+                 loading="lazy">
+
+            <figcaption>
+                <i>Fallen Star</i> — Installation view, Budapest Gallery, Budapest, Hungary, 2025.
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/fallen-star/fallen-star-06.jpg"
+                 alt="Fallen Star — video projection"
+                 loading="lazy">
+        </figure>
+
+        <figure class="fallen-vertical">
+            <img src="images/fallen-star/fallen-star-07.jpg"
+                 alt="Fallen Star — exhibition view"
+                 loading="lazy">
+        </figure>
+
+        <figure>
+            <img src="images/fallen-star/fallen-star-08.jpg"
+                 alt="Fallen Star — installation and ritual objects"
+                 loading="lazy">
+        </figure>
+
+        <a href="works.html" class="back-to-works">
+            ← Back to Works
+        </a>
+
+    </section>
+
+</main>
+
+<script>
+function playFallenStar(button) {
+    const container = button.parentElement;
+
+    const iframe = document.createElement('iframe');
+
+    iframe.src = 'https://www.youtube-nocookie.com/embed/mNoD3z8Xhp4?autoplay=1&rel=0';
+    iframe.title = 'Fallen Star — Lina Filipovich';
+    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+
+    container.replaceChildren(iframe);
+}
+</script>
+
+</body>
+</html>
