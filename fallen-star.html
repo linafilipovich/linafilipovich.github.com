@@ -201,16 +201,11 @@
 
 <script>
 function playFallenStar(button) {
-    const container = button.parentElement;
-
-    const iframe = document.createElement('iframe');
-
-    iframe.src = 'https://www.youtube-nocookie.com/embed/mNoD3z8Xhp4?autoplay=1&rel=0';
-    iframe.title = 'Fallen Star — Lina Filipovich';
-    iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-    iframe.allowFullscreen = true;
-
-    container.replaceChildren(iframe);
+    window.open(
+        'https://youtu.be/mNoD3z8Xhp4',
+        '_blank',
+        'noopener,noreferrer'
+    );
 }
 </script>
 
