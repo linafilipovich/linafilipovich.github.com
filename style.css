@@ -1999,3 +1999,10 @@ body.project-page {
         gap: 10px;
     }
 }
+/* FOUND FOOTAGE — White film titles */
+
+.found-footage-page .project-information h3,
+.found-footage-page .gallery-section-title {
+    color: #ffffff !important;
+    font-weight: 700;
+}
