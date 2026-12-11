@@ -2327,3 +2327,31 @@ body.release-page .project-gallery .release-press {
         width: 100% !important;
     }
 }
+/* RELEASE — UNIFIED ALIGNMENT */
+
+body.release-page .project-gallery .bandcamp-artwork,
+body.release-page .project-gallery figure.release-edition,
+body.release-page .project-gallery .release-press {
+    width: 95% !important;
+    max-width: 800px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body.release-page .project-gallery figure.release-edition img {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 800px) {
+    body.release-page .project-gallery .bandcamp-artwork,
+    body.release-page .project-gallery figure.release-edition,
+    body.release-page .project-gallery .release-press {
+        width: 100% !important;
+    }
+}
