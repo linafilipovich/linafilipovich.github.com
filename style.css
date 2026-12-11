@@ -1614,3 +1614,116 @@ body.project-page {
         width: 100%;
     }
 }
+/* =========================================
+   THE ABSENTS
+   ========================================= */
+
+/* Project layout */
+
+.absents-page .project-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+    gap: 40px;
+    align-items: start;
+    padding-bottom: 60px;
+}
+
+/* Left column */
+
+.absents-page .project-information {
+    position: sticky;
+    top: 30px;
+    align-self: start;
+    max-height: calc(100dvh - 60px);
+    overflow-y: auto;
+    padding-right: 15px;
+}
+
+/* Gallery */
+
+.absents-page .project-gallery {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: 28px;
+}
+
+.absents-page .project-gallery figure {
+    width: 100%;
+    margin: 0;
+}
+
+.absents-page .project-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    max-height: none;
+    object-fit: contain;
+}
+
+/* Vertical photographs */
+
+.absents-page .project-gallery figure.absents-vertical {
+    width: 65%;
+    margin: 0 auto;
+}
+
+/* Captions */
+
+.absents-page .project-gallery figcaption {
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* Diptychs */
+
+.absents-page .gallery-diptych {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+}
+
+.absents-page .gallery-diptych figure {
+    width: 100%;
+    margin: 0;
+}
+
+/* Section titles */
+
+.absents-page .gallery-section-title {
+    font-size: 13px;
+    margin: 35px 0 0;
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .absents-page .project-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .absents-page .project-information {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        padding-right: 0;
+    }
+
+    .absents-page .project-gallery {
+        gap: 20px;
+    }
+
+    .absents-page .project-gallery figure.absents-vertical {
+        width: 100%;
+    }
+
+    .absents-page .gallery-diptych {
+        gap: 10px;
+    }
+}
