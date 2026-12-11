@@ -685,3 +685,57 @@ footer {
         gap: 10px;
     }
 }
+
+/* SOUND — DISCOGRAPHY */
+
+.sound-page .sound-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    column-gap: 25px;
+    row-gap: 40px;
+}
+
+.sound-page .sound-grid .project {
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+}
+
+.sound-page .sound-grid .project img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    background: #000;
+}
+
+.sound-page .project-caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.sound-page .project-caption span:last-child {
+    flex-shrink: 0;
+}
+
+.sound-page .release-label {
+    font-size: 11px;
+    color: #999;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+@media (max-width: 1000px) {
+    .sound-page .sound-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .sound-page .sound-grid {
+        grid-template-columns: 1fr;
+    }
+}
