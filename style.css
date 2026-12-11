@@ -2355,3 +2355,23 @@ body.release-page .project-gallery figure.release-edition img {
         width: 100% !important;
     }
 }
+/* RELEASE — EXACT WIDTH ALIGNMENT */
+
+body.release-page .project-gallery .bandcamp-artwork,
+body.release-page .project-gallery figure.release-edition,
+body.release-page .project-gallery .release-press {
+    width: 100% !important;
+    max-width: 600px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+}
+
+body.release-page .project-gallery .bandcamp-artwork iframe,
+body.release-page .project-gallery figure.release-edition img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+}
