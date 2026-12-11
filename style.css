@@ -2025,3 +2025,22 @@ body.project-page {
         width: 100%;
     }
 }
+/* GNOSTIC MASSES — Image sizes and typography */
+
+.gnostic-page .project-gallery img.gnostic-vertical {
+    width: 65%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.gnostic-page .project-metadata p,
+.gnostic-page .project-context p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+@media (max-width: 800px) {
+    .gnostic-page .project-gallery img.gnostic-vertical {
+        width: 100%;
+    }
+}
