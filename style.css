@@ -2402,3 +2402,11 @@ body.release-page .project-gallery .back-to-sound {
 body.release-page .back-to-sound:hover {
     color: #999;
 }
+body.release-page .project-gallery .back-to-sound {
+    color: #888888 !important;
+    transition: color 0.2s ease;
+}
+
+body.release-page .project-gallery .back-to-sound:hover {
+    color: #ffffff !important;
+}
