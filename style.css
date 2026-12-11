@@ -2050,3 +2050,140 @@ body.sound-page .sound-grid .project .release-label {
     font-weight: 400 !important;
     margin-top: 4px;
 }
+
+/* ========================================
+   SOUND — INDIVIDUAL RELEASES
+======================================== */
+
+body.release-page {
+    background: #000;
+    color: #fff;
+    height: auto;
+    overflow: visible;
+}
+
+.release-page header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.release-page header h1,
+.release-page nav ul {
+    margin: 0;
+}
+
+.release-page .project-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+    gap: 40px;
+    align-items: start;
+    padding-bottom: 60px;
+}
+
+.release-page .project-information {
+    position: sticky;
+    top: 30px;
+    max-height: calc(100dvh - 60px);
+    overflow-y: auto;
+    padding-right: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #444 transparent;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.release-page .project-information h2 {
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.release-page .project-description {
+    margin-top: 30px;
+}
+
+.release-page .project-gallery {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    min-width: 0;
+}
+
+.release-page .release-cover {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.release-page .release-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.release-page .bandcamp-player {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.release-page .bandcamp-player iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+}
+
+.release-page .release-press {
+    width: 65%;
+    margin: 25px auto 0;
+}
+
+.release-page .release-press h3 {
+    font-size: 13px;
+    font-weight: normal;
+    margin: 0 0 30px;
+}
+
+.release-page .press-item {
+    margin-bottom: 35px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.release-page .press-quote {
+    font-style: italic;
+}
+
+.release-page .press-credit {
+    color: #888;
+    font-size: 11px;
+}
+
+@media (max-width: 800px) {
+
+    .release-page header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        margin-bottom: 35px;
+    }
+
+    .release-page .project-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .release-page .project-information {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        padding-right: 0;
+    }
+
+    .release-page .release-cover,
+    .release-page .bandcamp-player,
+    .release-page .release-press {
+        width: 100%;
+    }
+}
