@@ -2280,3 +2280,50 @@ body.release-page .project-gallery figure.release-cover img {
         width: 100% !important;
     }
 }
+/* RELEASE — INTERACTIVE ALBUM ARTWORK */
+
+body.release-page .project-layout {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+    gap: 40px;
+}
+
+body.release-page .project-gallery {
+    align-items: center;
+    gap: 25px;
+}
+
+body.release-page .project-gallery .bandcamp-artwork,
+body.release-page .project-gallery .release-press {
+    width: 95% !important;
+    max-width: 800px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 0;
+}
+
+.release-page .bandcamp-artwork {
+    aspect-ratio: 1 / 1;
+}
+
+.release-page .bandcamp-artwork iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.release-page .release-press {
+    margin-top: 30px;
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    body.release-page .project-layout {
+        grid-template-columns: 1fr;
+    }
+
+    body.release-page .project-gallery .bandcamp-artwork,
+    body.release-page .project-gallery .release-press {
+        width: 100% !important;
+    }
+}
