@@ -2187,3 +2187,22 @@ body.release-page {
         width: 100%;
     }
 }
+/* RELEASE — COVER AND PLAYER SIZE */
+
+.release-page .project-gallery figure.release-cover,
+.release-page .bandcamp-player {
+    width: 65% !important;
+    max-width: 400px !important;
+    margin: 0 auto;
+}
+
+.release-page .project-gallery {
+    gap: 18px;
+}
+
+@media (max-width: 800px) {
+    .release-page .project-gallery figure.release-cover,
+    .release-page .bandcamp-player {
+        width: 100% !important;
+    }
+}
