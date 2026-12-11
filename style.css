@@ -2006,3 +2006,22 @@ body.project-page {
     color: #ffffff !important;
     font-weight: 700;
 }
+/* GNOSTIC MASSES — Typography and image sizes */
+
+.gnostic-page .project-metadata p,
+.gnostic-page .project-context p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.gnostic-page .project-gallery img.gnostic-vertical {
+    width: 65%;
+    height: auto;
+    margin: 0 auto;
+}
+
+@media (max-width: 800px) {
+    .gnostic-page .project-gallery img.gnostic-vertical {
+        width: 100%;
+    }
+}
