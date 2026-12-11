@@ -1741,6 +1741,29 @@ body.project-page {
    FOUND FOOTAGE
    ========================================= */
 
+/* Header */
+
+.found-footage-page header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.found-footage-page header h1 {
+    margin: 0;
+    flex-shrink: 0;
+}
+
+.found-footage-page header nav ul {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 0;
+}
+
 /* Project layout */
 
 .found-footage-page .project-layout {
@@ -1760,69 +1783,38 @@ body.project-page {
     max-height: calc(100dvh - 60px);
     overflow-y: auto;
     padding-right: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #444 transparent;
+    font-size: 13px;
+    line-height: 1.6;
 }
 
-/* Right column */
+.found-footage-page .project-information h2 {
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.found-footage-page .project-information h3 {
+    font-size: 13px;
+    margin: 30px 0 15px;
+}
+
+.found-footage-page .film-information {
+    margin-top: 35px;
+}
+
+/* Gallery */
 
 .found-footage-page .project-gallery {
     display: flex;
     flex-direction: column;
     width: 100%;
     min-width: 0;
-    gap: 70px;
+    gap: 28px;
 }
-
-/* Film sections */
-
-.found-footage-page .film-section {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    min-width: 0;
-}
-
-.found-footage-page .film-section h2 {
-    font-size: 16px;
-    font-weight: normal;
-    margin: 0;
-}
-
-/* Film descriptions */
-
-.found-footage-page .film-information {
-    font-size: 13px;
-    line-height: 1.6;
-    max-width: 720px;
-}
-
-.found-footage-page .film-information p {
-    margin: 0 0 15px;
-}
-
-.found-footage-page .film-information p:last-child {
-    margin-bottom: 0;
-}
-
-/* YouTube videos */
-
-.found-footage-page .film-video {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: #000;
-}
-
-.found-footage-page .film-video iframe {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border: 0;
-}
-
-/* Images */
 
 .found-footage-page .project-gallery figure {
     width: 100%;
-    min-width: 0;
     margin: 0;
 }
 
@@ -1835,40 +1827,78 @@ body.project-page {
     object-fit: contain;
 }
 
+/* Film titles */
+
+.found-footage-page .gallery-section-title {
+    font-size: 13px;
+    margin: 45px 0 0;
+}
+
+.found-footage-page .gallery-section-title:first-child {
+    margin-top: 0;
+}
+
+/* Clickable video covers */
+
+.found-footage-page .film-video-cover {
+    position: relative;
+    display: block;
+    width: 100%;
+    background: #000;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.found-footage-page .film-video-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.found-footage-page .film-play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    font-size: 20px;
+    transition: background 0.2s ease;
+}
+
+.found-footage-page .film-video-cover:hover .film-play-icon {
+    background: rgba(0, 0, 0, 0.9);
+}
+
 /* Film stills */
 
 .found-footage-page .film-stills {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
+    gap: 15px;
     align-items: start;
 }
-
-.found-footage-page .project-gallery .film-stills img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 3;
-    object-fit: contain;
-    background: #000;
-}
-
-/* Triptych */
 
 .found-footage-page .film-triptych {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-/* Installation views */
-
-.found-footage-page .film-installation {
+.found-footage-page .film-stills figure {
     width: 100%;
+    margin: 0;
 }
 
-/* Film poster */
+/* Poster */
 
 .found-footage-page .project-gallery figure.film-poster {
     width: 65%;
-    margin: 10px auto 0;
+    margin: 0 auto;
 }
 
 /* Captions */
@@ -1877,19 +1907,28 @@ body.project-page {
 .found-footage-page .film-caption {
     font-size: 11px;
     line-height: 1.5;
-}
-
-.found-footage-page .project-gallery figcaption {
     margin-top: 10px;
 }
 
 .found-footage-page .film-caption {
-    margin: -14px 0 0;
+    margin: -15px 0 0;
 }
 
 /* Mobile */
 
 @media (max-width: 800px) {
+
+    .found-footage-page header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        margin-bottom: 35px;
+    }
+
+    .found-footage-page header nav ul {
+        justify-content: flex-start;
+        gap: 15px;
+    }
 
     .found-footage-page .project-layout {
         grid-template-columns: 1fr;
@@ -1904,19 +1943,15 @@ body.project-page {
     }
 
     .found-footage-page .project-gallery {
-        gap: 50px;
-    }
-
-    .found-footage-page .film-section {
         gap: 20px;
     }
 
     .found-footage-page .film-stills {
-        gap: 8px;
+        gap: 10px;
     }
 
     .found-footage-page .film-triptych {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: 1fr;
     }
 
     .found-footage-page .project-gallery figure.film-poster {
