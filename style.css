@@ -2375,3 +2375,11 @@ body.release-page .project-gallery figure.release-edition img {
     max-width: 100% !important;
     margin: 0 !important;
 }
+.release-page .back-to-sound {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto 40px;
+    text-align: left;
+    box-sizing: border-box;
+}
