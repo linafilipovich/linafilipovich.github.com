@@ -2206,3 +2206,33 @@ body.release-page {
         width: 100% !important;
     }
 }
+/* RELEASE — MINIMAL PLAYER LAYOUT */
+
+.release-page .project-gallery figure.release-cover,
+.release-page .bandcamp-player,
+.release-page .release-press {
+    width: 85% !important;
+    max-width: 550px !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.release-page .project-gallery {
+    gap: 15px;
+}
+
+.release-page .bandcamp-player iframe {
+    height: 42px !important;
+}
+
+.release-page .release-press {
+    margin-top: 40px;
+}
+
+@media (max-width: 800px) {
+    .release-page .project-gallery figure.release-cover,
+    .release-page .bandcamp-player,
+    .release-page .release-press {
+        width: 100% !important;
+    }
+}
