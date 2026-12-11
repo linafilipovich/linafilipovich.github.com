@@ -2236,3 +2236,47 @@ body.release-page {
         width: 100% !important;
     }
 }
+/* RELEASE — FINAL ALIGNMENT */
+
+.release-page .project-gallery {
+    align-items: center;
+    gap: 15px;
+}
+
+body.release-page .project-gallery figure.release-cover,
+body.release-page .project-gallery .bandcamp-player,
+body.release-page .project-gallery .release-press {
+    width: 90% !important;
+    max-width: 650px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    box-sizing: border-box;
+}
+
+body.release-page .project-gallery figure.release-cover img {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    margin: 0 !important;
+}
+
+.release-page .bandcamp-player iframe {
+    display: block;
+    width: 100% !important;
+    height: 42px !important;
+}
+
+.release-page .release-press {
+    margin-top: 40px;
+    padding: 0;
+    text-align: left;
+}
+
+@media (max-width: 800px) {
+    body.release-page .project-gallery figure.release-cover,
+    body.release-page .project-gallery .bandcamp-player,
+    body.release-page .project-gallery .release-press {
+        width: 100% !important;
+    }
+}
