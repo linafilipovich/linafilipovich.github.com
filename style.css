@@ -662,3 +662,22 @@ footer {
         gap: 10px;
     }
 }
+/* THE ABSENTS — vertical image correction */
+
+.absents-page .project-gallery figure.absents-vertical {
+    width: 65% !important;
+    max-width: 65% !important;
+    margin: 0 auto !important;
+}
+
+.absents-page .project-gallery figure.absents-vertical img {
+    width: 100% !important;
+    height: auto !important;
+}
+
+@media (max-width: 800px) {
+    .absents-page .project-gallery figure.absents-vertical {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+}
