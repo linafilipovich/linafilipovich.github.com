@@ -1958,3 +1958,44 @@ body.project-page {
         width: 100%;
     }
 }
+/* FOUND FOOTAGE — Final adjustments */
+
+/* Bold film titles */
+
+.found-footage-page .project-information h3,
+.found-footage-page .gallery-section-title {
+    font-weight: 700;
+}
+
+/* Uniform film stills */
+
+.found-footage-page .film-stills {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+}
+
+.found-footage-page .film-stills figure {
+    width: 100%;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.found-footage-page .film-stills figure img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Mobile */
+
+@media (max-width: 800px) {
+
+    .found-footage-page .film-stills {
+        gap: 10px;
+    }
+}
