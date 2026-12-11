@@ -586,3 +586,33 @@ footer {
         margin-top: 35px;
     }
 }
+/* THE ABSENTS */
+
+.absents-page .project-gallery figure.absents-vertical {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.absents-page .gallery-section-title {
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+.absents-page .gallery-diptych {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-items: start;
+}
+
+@media (max-width: 800px) {
+
+    .absents-page .project-gallery figure.absents-vertical {
+        width: 100%;
+    }
+
+    .absents-page .gallery-diptych {
+        gap: 10px;
+    }
+
+}
