@@ -2044,3 +2044,9 @@ body.project-page {
         width: 100%;
     }
 }
+body.sound-page .sound-grid .project .release-label {
+    color: #888888 !important;
+    font-size: 11px !important;
+    font-weight: 400 !important;
+    margin-top: 4px;
+}
