@@ -594,11 +594,11 @@ body.fullscreen-home.invert-colors .home-caption {
         display: none;
     }
 
-    .home-caption .caption-title::after,
-    .home-caption .caption-details::after {
-        content: " â€” ";
-        font-weight: normal;
-    }
+.home-caption .caption-title::after,
+.home-caption .caption-details::after {
+    content: " \2014 ";
+    font-weight: normal;
+}
 }
 
 
