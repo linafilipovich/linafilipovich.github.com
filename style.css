@@ -2716,3 +2716,14 @@ body.info-page header nav ul {
     display: flex;
     justify-content: flex-end;
 }
+@media (min-width: 1101px) {
+    body.info-page .info-layout {
+        grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+        gap: 5vw;
+    }
+}
+
+body.info-page .info-cv-section h2,
+body.info-page .info-year {
+    color: #aaaaaa;
+}
