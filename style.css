@@ -2699,3 +2699,20 @@ body.info-page .info-year {
     }
 
 }
+/* INFO — HEADER */
+
+body.info-page header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+body.info-page header nav {
+    margin-left: auto;
+    text-align: right;
+}
+
+body.info-page header nav ul {
+    display: flex;
+    justify-content: flex-end;
+}
