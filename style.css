@@ -2451,3 +2451,64 @@ body.release-page .release-press-diptych figcaption {
         gap: 20px;
     }
 }
+/* MAGNIFICAT — DELUXE VINYL EDITION */
+
+body.magnificat-release-page .magnificat-edition-gallery {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+body.magnificat-release-page .magnificat-edition-gallery h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 12px 0 24px;
+}
+
+body.magnificat-release-page .magnificat-edition-gallery figure {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 0 24px !important;
+    padding: 0 !important;
+}
+
+body.magnificat-release-page .magnificat-edition-gallery img {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto;
+    margin: 0 !important;
+}
+
+body.magnificat-release-page .magnificat-edition-gallery figcaption {
+    width: 100% !important;
+    margin: 8px 0 0 !important;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #888888;
+    text-align: left;
+}
+
+body.magnificat-release-page .magnificat-edition-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+body.magnificat-release-page .magnificat-edition-grid figure {
+    margin: 0 !important;
+}
+
+body.magnificat-release-page .project-description h3:not(:first-child) {
+    margin-top: 32px;
+}
+
+@media (max-width: 480px) {
+    body.magnificat-release-page .magnificat-edition-grid {
+        gap: 10px;
+    }
+}
