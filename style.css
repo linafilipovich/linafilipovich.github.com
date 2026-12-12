@@ -2512,3 +2512,190 @@ body.magnificat-release-page .project-description h3:not(:first-child) {
         gap: 10px;
     }
 }
+/* ========================================
+   INFO PAGE
+======================================== */
+
+body.info-page {
+    background: #000000;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+body.info-page .info-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 30fr) minmax(0, 70fr);
+    gap: 7vw;
+    align-items: start;
+    width: 100%;
+    padding: 45px 30px 100px;
+    box-sizing: border-box;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+
+/* LEFT COLUMN */
+
+body.info-page .info-biography {
+    min-width: 0;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+body.info-page .info-biography p {
+    margin: 0 0 18px;
+}
+
+body.info-page .info-curatorial-text {
+    margin-top: 26px;
+}
+
+body.info-page .info-text-credit {
+    font-size: 11px;
+    color: #888888;
+    margin-top: 8px;
+    margin-bottom: 28px !important;
+}
+
+
+/* CONTACT / FOLLOW / DOWNLOAD */
+
+body.info-page .info-links {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+}
+
+body.info-page .info-link-row {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    gap: 12px;
+    margin-bottom: 18px;
+    align-items: start;
+}
+
+body.info-page .info-link-row h3 {
+    margin: 0;
+    font-size: 11px;
+    font-weight: normal;
+    color: #888888;
+}
+
+body.info-page .info-link-row a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.2s ease;
+}
+
+body.info-page .info-link-row a:hover {
+    color: #888888;
+}
+
+
+/* RIGHT COLUMN — CV */
+
+body.info-page .info-cv {
+    min-width: 0;
+}
+
+body.info-page .info-cv-section {
+    display: grid;
+    grid-template-columns: minmax(105px, 23%) minmax(0, 1fr);
+    gap: 22px;
+    padding: 20px 0;
+    border-top: 1px solid #333333;
+    align-items: start;
+}
+
+body.info-page .info-cv-section:first-child {
+    padding-top: 0;
+    border-top: none;
+}
+
+body.info-page .info-cv-section h2 {
+    margin: 0;
+    font-size: 11px;
+    font-weight: normal;
+    line-height: 1.65;
+    color: #888888;
+}
+
+body.info-page .info-cv-entries {
+    min-width: 0;
+}
+
+body.info-page .info-entry {
+    display: grid;
+    grid-template-columns: 45px minmax(0, 1fr);
+    gap: 12px;
+    align-items: start;
+    margin-bottom: 10px;
+}
+
+body.info-page .info-entry:last-child {
+    margin-bottom: 0;
+}
+
+body.info-page .info-entry p {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+body.info-page .info-year {
+    color: #888888;
+    font-size: 12px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+    body.info-page .info-layout {
+        grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+        gap: 40px;
+    }
+
+    body.info-page .info-cv-section {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    body.info-page .info-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 30px 20px 80px;
+    }
+
+    body.info-page .info-biography {
+        font-size: 13px;
+    }
+
+    body.info-page .info-cv-section {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 22px 0;
+    }
+
+    body.info-page .info-cv-section:first-child {
+        border-top: 1px solid #333333;
+        padding-top: 22px;
+    }
+
+    body.info-page .info-entry {
+        grid-template-columns: 42px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+}
