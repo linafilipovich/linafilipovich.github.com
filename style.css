@@ -2867,3 +2867,9 @@ body.info-page .info-cv {
     }
 
 }
+@media (min-width: 801px) {
+    body.info-page .info-links,
+    body.info-page .info-cv {
+        margin-top: 45px;
+    }
+}
