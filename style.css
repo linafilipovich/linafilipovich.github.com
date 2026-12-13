@@ -2873,3 +2873,33 @@ body.info-page .info-cv {
         margin-top: 45px;
     }
 }
+/* INFO — MOBILE HEADER FIX */
+
+@media (max-width: 800px) {
+
+    body.info-page header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    body.info-page header h1 {
+        white-space: nowrap;
+    }
+
+    body.info-page header nav {
+        margin-left: 0;
+        width: 100%;
+        text-align: left;
+    }
+
+    body.info-page header nav ul {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 12px;
+    }
+
+    body.info-page header nav a {
+        white-space: nowrap;
+    }
+}
