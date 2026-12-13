@@ -2727,3 +2727,85 @@ body.info-page .info-cv-section h2,
 body.info-page .info-year {
     color: #aaaaaa;
 }
+/* ========================================
+   INFO — NEW LAYOUT
+======================================== */
+
+body.info-page .info-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+    column-gap: 5vw;
+    row-gap: 35px;
+    align-items: start;
+}
+
+/* BIOGRAPHY — FULL WIDTH */
+
+body.info-page .info-biography {
+    display: contents;
+}
+
+body.info-page .info-biography > p,
+body.info-page .info-curatorial-text {
+    grid-column: 1 / -1;
+    max-width: 1000px;
+    width: 100%;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+body.info-page .info-biography > p {
+    margin: 0;
+}
+
+body.info-page .info-curatorial-text {
+    margin: 0;
+}
+
+body.info-page .info-curatorial-text p {
+    margin: 0 0 15px;
+}
+
+body.info-page .info-curatorial-text .info-text-credit {
+    margin-bottom: 0 !important;
+}
+
+/* CONTACT / FOLLOW / DOWNLOAD */
+
+body.info-page .info-links {
+    grid-column: 1;
+    grid-row: 4;
+    margin-top: 0;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+}
+
+/* CV — RIGHT COLUMN */
+
+body.info-page .info-cv {
+    grid-column: 2;
+    grid-row: 4;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+}
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    body.info-page .info-layout {
+        grid-template-columns: 1fr;
+        row-gap: 25px;
+    }
+
+    body.info-page .info-links,
+    body.info-page .info-cv {
+        grid-column: 1;
+        grid-row: auto;
+    }
+
+    body.info-page .info-cv-section:first-child {
+        border-top: none;
+        padding-top: 0;
+    }
+}
