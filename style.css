@@ -2903,3 +2903,24 @@ body.info-page .info-cv {
         white-space: nowrap;
     }
 }
+/* HOME — MOBILE CAPTION WIDTH */
+
+@media (max-width: 800px) {
+
+    div:has(> .caption-title) {
+        width: 85vw !important;
+        max-width: 85vw !important;
+        box-sizing: border-box;
+    }
+
+    .caption-details,
+    .caption-exhibition {
+        width: 100%;
+        max-width: none;
+    }
+
+    .caption-exhibition br {
+        display: none;
+    }
+
+}
